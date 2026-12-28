@@ -1,0 +1,111 @@
+breakdown,group,matched_shootouts,first_team_known,first_team_unknown,first_team_wins,second_team_wins,first_team_win_pct,wilson_95_lower_pct,wilson_95_upper_pct,source_commit
+overall,All matched competitions,733,268,465,141,127,52.611940,46.639285,58.510776,ca84241bb3eed854a1956a2fab442fe4daad40dd
+sensitivity,Drawn individual match score only,696,263,433,137,126,52.091255,46.067149,58.055149,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,AFCON finals,47,40,7,21,19,52.500000,37.497362,67.064530,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,FIFA World Cup finals tournament,39,39,0,17,22,43.589744,29.304754,59.024308,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,Copa América,33,33,0,17,16,51.515152,35.218375,67.495958,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,UEFA EURO finals tournament,25,25,0,13,12,52.000000,33.498517,69.968714,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,AFC Asian Cup finals,27,20,7,11,9,55.000000,34.208534,74.180214,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,CONCACAF Gold Cup,18,18,0,9,9,50.000000,29.031022,70.968978,ca84241bb3eed854a1956a2fab442fe4daad40dd
+competition_group,All other competitions,544,93,451,53,40,56.989247,46.847526,66.576477,ca84241bb3eed854a1956a2fab442fe4daad40dd
+era,Before 2000,279,56,223,33,23,58.928571,45.877597,70.833226,ca84241bb3eed854a1956a2fab442fe4daad40dd
+era,2000–2009,153,40,113,26,14,65.000000,49.505881,77.865471,ca84241bb3eed854a1956a2fab442fe4daad40dd
+era,2010–2019,171,63,108,27,36,42.857143,31.396918,55.138385,ca84241bb3eed854a1956a2fab442fe4daad40dd
+era,2020–2026,130,109,21,55,54,50.458716,41.218106,59.668094,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,African Cup of Nations,47,40,7,21,19,52.500000,37.497362,67.064530,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,FIFA World Cup,39,39,0,17,22,43.589744,29.304754,59.024308,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Copa América,33,33,0,17,16,51.515152,35.218375,67.495958,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,UEFA Euro,25,25,0,13,12,52.000000,33.498517,69.968714,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,AFC Asian Cup,27,20,7,11,9,55.000000,34.208534,74.180214,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Gold Cup,18,18,0,9,9,50.000000,29.031022,70.968978,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,FIFA World Cup qualification,21,12,9,8,4,66.666667,39.062209,86.187991,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,FIFA Series,8,8,0,4,4,50.000000,21.521606,78.478394,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Baltic Cup,7,7,0,3,4,42.857143,15.821986,74.954164,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Confederations Cup,6,6,0,2,4,33.333333,9.677141,70.000668,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Gold Cup qualification,6,6,0,2,4,33.333333,9.677141,70.000668,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,UEFA Euro qualification,6,6,0,5,1,83.333333,43.649718,96.994663,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Kirin Cup,5,4,1,2,2,50.000000,15.003899,84.996101,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,UEFA Nations League,4,4,0,2,2,50.000000,15.003899,84.996101,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Arab Cup,8,3,5,2,1,66.666667,20.765960,93.850806,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Arab Cup qualification,3,3,0,2,1,66.666667,20.765960,93.850806,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CONCACAF Nations League,3,3,0,2,1,66.666667,20.765960,93.850806,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,COSAFA Cup,63,3,60,1,2,33.333333,6.149194,79.234040,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,King Hassan II Tournament,5,3,2,3,0,100.000000,43.850297,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,China Cup,2,2,0,1,1,50.000000,9.453121,90.546879,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Island Games,10,2,8,2,0,100.000000,34.238023,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Jordan International Tournament,3,2,1,2,0,100.000000,34.238023,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,King's Cup,16,2,14,0,2,0.000000,0.000000,65.761977,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,SAFF Cup,4,2,2,2,0,100.000000,34.238023,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,AFC Asian Cup qualification,6,1,5,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,AFC Solidarity Cup,2,1,1,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Bangabandhu Cup,1,1,0,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CONIFA World Football Cup,17,1,16,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CONMEBOL–UEFA Cup of Champions,1,1,0,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Copa Confraternidad,1,1,0,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,FIFA 75th Anniversary Cup,1,1,0,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,FIFA ASEAN Cup,1,1,0,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Four Nations Tournament,8,1,7,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Gulf Cup,4,1,3,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Lunar New Year Cup,6,1,5,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Marlboro Cup,1,1,0,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Miami Cup,1,1,0,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Oceania Nations Cup,1,1,0,1,0,100.000000,20.654931,100.000000,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Scania 100 Tournament,1,1,0,0,1,0.000000,0.000000,79.345069,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,ABCS Tournament,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,AFF Championship,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,African Cup of Nations qualification,28,0,28,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Al Ain International Cup,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,All-African Games,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Amílcar Cabral Cup,13,0,13,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Asian Games,9,0,9,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Beijing International Friendship Tournament,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CECAFA Cup,47,0,47,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CFU Caribbean Cup,5,0,5,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CFU Caribbean Cup qualification,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,CONIFA European Football Cup,8,0,8,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,COSAFA Cup qualification,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Copa Félix Bogado,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Copa Paz del Chaco,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Corsica Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Coupe de l'Outre-Mer,7,0,7,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Cup of Ancient Civilizations,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Cyprus International Tournament,9,0,9,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Dakar Tournament,4,0,4,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Dynasty Cup,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,FIFI Wild Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Four Nations' Cup,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Friendly,57,0,57,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Fuchs International Tournament,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Great Wall Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Hungary Heritage Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Indian Ocean Island Games,8,0,8,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Jakarta Anniversary Tournament,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Korea Cup,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Kuneitra Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,LG Cup,11,0,11,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Los Angeles Nations Cup,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,MSG Prime Minister's Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Mahinda Rajapaksa Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Matthews Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Merdeka Tournament,9,0,9,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Merlion Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Muratti Vase,5,0,5,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Navruz Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Nehru Cup,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Outrigger Challenge Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Pacific Games,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Palestine Cup,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Prime Minister's Cup,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Real Madrid 75th Anniversary Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,South Asian Games,5,0,5,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,South Pacific Games,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Southeast Asian Games,10,0,10,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Southeast Asian Peninsular Games,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,TIFOCO Tournament,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,UDEAC Cup,8,0,8,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,UNCAF Cup,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,United Arab Emirates Friendship Tournament,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Vietnam Independence Cup,2,0,2,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,Viva World Cup,1,0,1,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,WAFF Championship,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
+specific_tournament,West African Cup,3,0,3,0,0,,,,ca84241bb3eed854a1956a2fab442fe4daad40dd
